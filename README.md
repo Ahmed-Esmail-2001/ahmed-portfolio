@@ -59,4 +59,4 @@ This site has no build step. Deploy the project folder as a static site.
 ## TODO checklist
 
 - Create `assets/images/og-image.png` and update the Open Graph and Twitter image tags.
-- Replace `TODO-YOUR-DOMAIN` with the final domain in the canonical URL, social metadata, `robots.txt`, and `sitemap.xml`.
+- Replace `ahmed-mohamed-ismail.vercel.app` with the final domain in the canonical URL, social metadata, `robots.txt`, and `sitemap.xml`.
